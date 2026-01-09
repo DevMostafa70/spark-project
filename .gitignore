@@ -1,0 +1,26 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+
+# Streamlit
+.streamlit/
+
+# Spark / Data
+data/
+data/http_cache/
+spark-warehouse/
+
+# Experiments / junk
+test_s3.py
+file:/
+from/
+tools/
+PY
+
+# OS
+.DS_Store
